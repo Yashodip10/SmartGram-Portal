@@ -1,0 +1,72 @@
+File Name,Location,Category,Status,Size (KB),Size (MB),Used In,Notes,Action
+video02.mp4,/assets,Video,Unused,65345.08,63.81,—,Never referenced in any PHP/JS,DELETE
+video02.a.mp4,/assets,Video,Unused,46552.81,45.46,—,Alternate version - never used,DELETE
+video01.mp4,/assets,Video,Unused,29587.37,28.89,—,Never referenced anywhere,DELETE
+g5 - Copy - Copy.jpg,/assets,Image,Duplicate,247.92,0.25,—,Exact duplicate of g5.jpg,DELETE
+g1.jpg,/assets,Image,Unused,191.79,0.19,—,Part of unused gallery,DELETE
+g2.jpg,/assets,Image,Unused,388.66,0.38,—,Part of unused gallery,DELETE
+g3.jpg,/assets,Image,Unused,235.73,0.23,—,Part of unused gallery,DELETE
+g5.jpg,/assets,Image,Unused,247.92,0.24,—,Original gallery image,DELETE
+g6.jpg,/assets,Image,Unused,448.93,0.44,—,Part of unused gallery,DELETE
+g7.jpg,/assets,Image,Unused,524.72,0.51,—,Part of unused gallery,DELETE
+g8.jpg,/assets,Image,Unused,201.91,0.20,—,Part of unused gallery,DELETE
+g9.jpg,/assets,Image,Unused,364.34,0.36,—,Part of unused gallery,DELETE
+g10.jpg,/assets,Image,Unused,601.97,0.59,—,Part of unused gallery,DELETE
+g11.jpg,/assets,Image,Unused,181.27,0.18,—,Part of unused gallery,DELETE
+g12.jpg,/assets,Image,Unused,641.82,0.63,—,Part of unused gallery,DELETE
+g13.jpg,/assets,Image,Unused,258.08,0.25,—,Part of unused gallery,DELETE
+g14.jpg,/assets,Image,Unused,358.72,0.35,—,Part of unused gallery,DELETE
+g17.jpg,/assets,Image,Unused,186.12,0.18,—,Part of unused gallery,DELETE
+gl1.jpg,/assets,Image,Unused,359.3,0.35,—,Gallery variant series 2,DELETE
+gl2.jpg,/assets,Image,Unused,410.88,0.40,—,Gallery variant series 2,DELETE
+gl3.jpg,/assets,Image,Unused,266.85,0.26,—,Gallery variant series 2,DELETE
+gl4.jpg,/assets,Image,Unused,416.39,0.41,—,Gallery variant series 2,DELETE
+gl5.jpg,/assets,Image,Unused,181.75,0.18,—,Gallery variant series 2,DELETE
+gl6.jpg,/assets,Image,Unused,173.32,0.17,—,Gallery variant series 2,DELETE
+gl7.jpg,/assets,Image,Unused,322.56,0.32,—,Gallery variant series 2,DELETE
+gl8.jpg,/assets,Image,Unused,288.81,0.28,—,Gallery variant series 2,DELETE
+gl9.jpg,/assets,Image,Unused,223.73,0.22,—,Gallery variant series 2,DELETE
+slide0.1.jpg,/assets,Image,Unused,3009.81,2.94,—,LARGE - Slide template,DELETE
+slide1.jpg,/assets,Image,Unused,159.52,0.16,—,Carousel slide,DELETE
+slide2.jpg,/assets,Image,Unused,262.19,0.26,—,Carousel slide,DELETE
+slide3.jpg,/assets,Image,Unused,434.55,0.42,—,Carousel slide,DELETE
+slide4.jpg,/assets,Image,Unused,36.2,0.04,—,Carousel slide,DELETE
+slide5.jpg,/assets,Image,Unused,17.57,0.02,—,Carousel slide,DELETE
+slide6.jpg,/assets,Image,Unused,152.51,0.15,—,Carousel slide,DELETE
+slide7.jpg,/assets,Image,Unused,94.81,0.09,—,Carousel slide,DELETE
+slode0.2.jpg,/assets,Image,Unused,259.56,0.25,—,Typo in name - slide variant,DELETE
+harshalphoto2.jpeg,/assets,Image,Unused,1.83,0.00,—,Team photo - never displayed,DELETE
+VIJAYPHOTO2.jpg,/assets,Image,Unused,166.34,0.16,—,Team photo - never displayed,DELETE
+yashodipphoto2.jpeg,/assets,Image,Unused,38.51,0.04,—,Team photo - never displayed,DELETE
+rocksfont-editor-ypkm_xzsn38-unsplash.jpg,/assets,Image,Unused,239.61,0.23,—,Stock photo - never used,DELETE
+shruti-singh-ilp4a4XCFUU-unsplash.jpg,/assets,Image,Unused,416.39,0.41,—,Stock photo - never used,DELETE
+map.png,/assets,Image,Unused,151.66,0.15,—,Map imagery unused,DELETE
+map2.png,/assets,Image,Unused,110.01,0.11,—,Map imagery unused,DELETE
+map3.png,/assets,Image,Unused,73.28,0.07,—,Map imagery unused,DELETE
+gram-office.jpg,/assets,Image,Unused,1.33,0.00,—,Placeholder image 1.33KB,DELETE
+user.jpg,/assets,Image,Unused,68.87,0.07,—,Redundant - no usage,DELETE
+profileimg.jpeg,/assets,Image,Unused,0.7,0.00,—,Redundant - admin version exists,DELETE
+style.css,/,CSS,Unused,UNKNOWN,UNKNOWN,—,Completely commented out line 12 index.php,DELETE
+app2.js,/,JavaScript,Unused,~1,0.00,—,Never loaded - toggleDropdown in app.js,DELETE
+ashok.jpeg,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"marriage.php, death.php",Official logo for certificates,KEEP
+birth_logo.jpg,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"birth.php",Birth certificate logo,KEEP
+logo.jpeg,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"birth.php, death.php",Official seal/logo,KEEP
+qr.jpeg,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"ALL certificate files",QR code for verification,KEEP
+sign.jpg,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"ALL certificate files",Digital signature,KEEP
+stamp.jpg,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"ALL certificate files",Official stamp seal,KEEP
+husband_photo.png,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"marriage.php",Marriage certificate template,KEEP
+wife_photo.png,/certificate/assets,Image,USED,UNKNOWN,UNKNOWN,"marriage.php",Marriage certificate template,KEEP
+regi-bg1.jpg,/admin/assets,Image,USED,UNKNOWN,UNKNOWN,"admin/login.php",Admin login background,KEEP
+profileimg.jpeg,/admin/assets,Image,USED,UNKNOWN,UNKNOWN,"admin/admin.php",Admin profile picture,KEEP
+regi-bg1.jpg,/user/assets,Image,USED,UNKNOWN,UNKNOWN,"user/otpverification.php",OTP verification background,KEEP
+regi-bg2.jpg,/user/assets,Image,USED,UNKNOWN,UNKNOWN,"user/register.php",Registration background 2,KEEP
+regi-bg3.jpg,/user/assets,Image,USED,UNKNOWN,UNKNOWN,"user/register.php",Registration background 3,KEEP
+regi-bg4.jpeg,/user/assets,Image,USED,UNKNOWN,UNKNOWN,"user/register.php",Registration background 4,KEEP
+regi-bg5.jpeg,/user/assets,Image,USED,UNKNOWN,UNKNOWN,"user/register.php",Registration background 5,KEEP
+app.js,/,JavaScript,USED,~2-3,0.003,"index.php (line 2348)","Image carousel, dropdown menu",KEEP
+index.php,/,PHP,USED,—,—,"Landing page main",Main homepage - contains 250+ lines of dead CSS comments,KEEP
+nav.php,/,PHP,USED,—,—,"All pages via include",Navigation bar component,KEEP
+database/db.php,/database,PHP,USED,—,—,"All database operations",Database connection config,KEEP
+Font Awesome 6.7.2,CDN,CSS,USED,—,—,"index.php, nav.php, ALL pages","Provides icons for entire app",KEEP
+Google Fonts Bundle,CDN,CSS,USED,—,—,"index.php (line 18)","Montserrat, Open Sans, PT Sans, Poppins",KEEP
+41x custom PHP files,Various,PHP,USED,—,—,"Application logic","All modules and services",KEEP
